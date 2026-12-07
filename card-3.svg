@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="214" viewBox="0 0 640 214" role="img" aria-label="Student Performance Tracker">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f1619"/><stop offset="1" stop-color="#2c2026"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#c08497" stop-opacity=".40"/><stop offset="1" stop-color="#c08497" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="640" height="214" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="640" height="214" fill="url(#bg)"/>
+    <circle cx="560" cy="30" r="140" fill="url(#glow)"><animateTransform attributeName="transform" type="translate" values="0,0; -30,20; 0,0" dur="14s" repeatCount="indefinite"/></circle>
+    <text x="604" y="84" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#f3e9dc" opacity=".09">03</text>
+    <text x="40" y="46" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c08497" letter-spacing="3">PROJECT</text>
+    <text x="40" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#f3e9dc">Student Performance Tracker</text>
+    <line x1="42" y1="108" x2="42" y2="108" stroke="#e0b8a6" stroke-width="2" stroke-linecap="round"><animate attributeName="x2" from="42" to="110" begin="0.4s" dur="1.2s" fill="freeze"/></line>
+    <text x="40" y="142" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#d8c3c9">A basic tracker for student performance, written in Python.</text>
+    <circle cx="46" cy="190" r="5" fill="#c08497"><animate attributeName="opacity" values=".5;1;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+    <text x="60" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d8c3c9">Python</text>
+    <text x="602" y="195" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e0b8a6" letter-spacing="1">VIEW REPOSITORY  →</text>
+  </g>
+  <rect x=".5" y=".5" width="639" height="213" rx="20" fill="none" stroke="#3f2c34"/>
+</svg>
